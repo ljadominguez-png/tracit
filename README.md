@@ -123,6 +123,21 @@ lib/
   * **`FloatingPlaybackBar`**: Mobile bottom transport bar (`RST`, `PREV`, `PLAY/PAUSE`, `NEXT`, step counter) with a collapsible speed slider (`0.5x–4.0x`).
   * **`NeoCard`, `NeoPillButton`, `NeoHighlightedTitle`**: Reusable neo-brutalist containers, hard-shadowed buttons, and highlighter accents.
 
+## Local Development & Deployment
+* Install dependencies & analyze
+    ```
+    flutter pub get
+    flutter analyze
+    ```
+* Run Locally
+    ```
+    flutter run -d chrome
+    ```
+* Build & deploy web release
+    ```
+    flutter build web --release
+    firebase deploy --only hosting
+    ```
 ## Authors
 
 * Bargado, Jhadieja D.
